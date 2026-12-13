@@ -35,6 +35,7 @@
 - [grep](https://www.gnu.org/software/grep/manual/grep.html)
 - [curl](https://curl.se/docs/tutorial.html)
 - [find](https://www.man7.org/linux/man-pages/man1/find.1.html)
+- [set options habr](https://habr.com/ru/articles/452522/?ysclid=mxmcpl7rr8362589935)
 ---
 ## Documents
 - [PulseAudio](https://www.freedesktop.org/wiki/Software/PulseAudio/Documentation/User/)
