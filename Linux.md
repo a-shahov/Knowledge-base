@@ -8,6 +8,7 @@
 ---
 ## Linux workflow
 - [zsh](https://zsh.sourceforge.io/)
+- [ctags](https://github.com/universal-ctags/ctags)
 - [neovim](https://neovim.io/)
 - [tmux](https://github.com/tmux/tmux/wiki)
 - [ranger](https://ranger.github.io/)
